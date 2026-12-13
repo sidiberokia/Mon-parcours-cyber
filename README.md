@@ -4,7 +4,7 @@
 Suivi quotidien de mon apprentissage (2h/jour : 45 min théorie + 1h15 pratique).
 
 ## 📅 Semaine 1 : Les fondations Réseaux
-- [ ] **Jour 1 :** Installation VM Ubuntu, découverte du terminal (`pwd`, `ls`, `cd`) et modèles LAN/WAN
+- [X] **Jour 1 :** Installation VM Ubuntu, découverte du terminal (`pwd`, `ls`, `cd`) et modèles LAN/WAN
 - [ ] **Jour 2 :** Modèle OSI & TCP/IP, test de connectivité (`ip a`, `ping`)
 - [ ] **Jour 3 :** Adressage IPv4, masques de sous-réseau et conversions binaires
 - [ ] **Jour 4 :** Protocoles DNS & DHCP (`nslookup`, `dig`)
